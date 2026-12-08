@@ -48,4 +48,8 @@ We provide pre-trained and RL-evaluated small-scale proxy models (1M and 60M par
 
 If you find our work or proxy models helpful in your research, please consider citing our paper:
 
-BibTeX will be released soon.
+@inproceedings{hantowards,
+  title={Towards Optimal Pre-training Data Mixtures for Empowering Reinforcement Learning in LLMs},
+  author={Han, Xue and Hu, Qian and Wang, Yitong and Gao, WenChun and Zhang, Lianlian and Wang, Qing and Mei, Lijun and Feng, Junlan and others},
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems}
+}
